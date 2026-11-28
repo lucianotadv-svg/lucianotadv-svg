@@ -1,70 +1,73 @@
+<p align="center"><b>🇧🇷 Português</b> · <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.en.md">🇺🇸 English</a> · <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.es.md">🇪🇸 Español</a> · <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.zh.md">🇨🇳 中文</a></p>
+
 <p align="center">
-  <b>🇧🇷 Português</b> ·
-  <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.en.md">🇺🇸 English</a> ·
-  <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.es.md">🇪🇸 Español</a> ·
-  <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.zh.md">🇨🇳 中文</a>
+  <img src="assets/crawl-pt.svg" alt="Abertura animada: Episódio I, Uma nova advocacia" width="100%">
 </p>
 
 <p align="center">
   <img src="imagens/hangar.jpg" alt="Luciano Torres Almeida em traje de piloto, diante de uma nave no hangar" width="100%">
 </p>
 
-<h1 align="center">Luciano Torres Almeida</h1>
+<h1 align="center">⟪ LUCIANO TORRES ALMEIDA ⟫</h1>
 
 <p align="center">
-  <b>Advogado · Empreendedor · Entusiasta de tecnologia</b><br>
-  <i>Há muito tempo, num escritório não tão distante, um advogado decidiu que a justiça também podia voar mais rápido.</i>
+  <a href="https://github.com/lucianotadv-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3200&pause=900&color=FFE81F&center=true&vCenter=true&width=760&lines=Advogado%20%E2%80%A2%20Empreendedor%20%E2%80%A2%20Entusiasta%20de%20tecnologia;Execu%C3%A7%C3%B5es%20%E2%80%A2%20Imobili%C3%A1rio%20%E2%80%A2%20Usucapi%C3%A3o;Lei%20%2B%20C%C3%B3digo%20%2B%20IA%20%3D%20Justi%C3%A7a%20em%20velocidade%20de%20dobra" alt="Advogado • Empreendedor • Entusiasta de tecnologia · Execuções • Imobiliário • Usucapião · Lei + Código + IA = Justiça em velocidade de dobra"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OAB%2FSP-358.951-1F4E79?style=for-the-badge" alt="OAB/SP 358.951">
-  <img src="https://img.shields.io/badge/Base-S%C3%A3o%20Paulo%2FSP-D4A233?style=for-the-badge" alt="Base: São Paulo/SP">
-  <img src="https://img.shields.io/badge/Status-Em%20miss%C3%A3o-C1440E?style=for-the-badge" alt="Status: em missão">
+  <img src="https://img.shields.io/badge/OAB%2FSP-358.951-FFE81F?style=for-the-badge&labelColor=000000" alt="OAB/SP: 358.951">
+  <img src="https://img.shields.io/badge/Base-S%C3%A3o%20Paulo%2FSP-00E5FF?style=for-the-badge&labelColor=000000" alt="Base: São Paulo/SP">
+  <img src="https://img.shields.io/badge/Status-Em%20miss%C3%A3o-FF5F1F?style=for-the-badge&labelColor=000000" alt="Status: Em missão">
+  <img src="https://komarev.com/ghpvc/?username=lucianotadv-svg&label=VISITORS&color=000000&style=for-the-badge" alt="visitors">
 </p>
 
----
+## `>_` TERMINAL DE BORDO
 
-## 🛰️ Relatório de missão
+```console
+luciano@cintra-torres:~$ whoami
+Luciano Torres Almeida :: advogado · empreendedor · entusiasta de tecnologia
+luciano@cintra-torres:~$ cat ./base.txt
+Cintra & Torres Advogados Associados — São Paulo, Brasil
+luciano@cintra-torres:~$ ls ./especialidades
+execucoes/  cobranca/  imobiliario/  usucapiao/
+luciano@cintra-torres:~$ sudo ./hiperpropulsor --burocracia=0
+[OK] prazos sob controle · robôs online · café no ponto
+luciano@cintra-torres:~$ █
+```
 
-<img src="imagens/piloto.jpg" alt="Retrato de Luciano em traje de piloto, segurando o capacete" width="300" align="right">
+## 🛰️ RELATÓRIO DE MISSÃO
 
-**Piloto em três frentes:**
+<img src="imagens/piloto.jpg" alt="Retrato de Luciano em traje de piloto, segurando o capacete" width="290" align="right">
 
-- ⚖️ **Advogado** — sócio do **Cintra & Torres Advogados Associados**, com atuação em **execuções e cobrança** (pelo credor e na defesa do executado) e em **direito imobiliário**, com ampla experiência em **usucapião**.
-- 🚀 **Empreendedor** — construindo um escritório que trabalha com processos claros, dados organizados e atendimento próximo.
-- 🤖 **Entusiasta de tecnologia** — automação, inteligência artificial e sistemas próprios para tirar o trabalho repetitivo do caminho e deixar o advogado livre para pensar.
+<b>Piloto em três frentes:</b>
 
-> *Que a técnica esteja com você.*
+- ⚖️ <b>Advogado</b> — sócio do <b>Cintra & Torres Advogados Associados</b>, com atuação em <b>execuções e cobrança</b> (pelo credor e na defesa do executado) e em <b>direito imobiliário</b>, com ampla experiência em <b>usucapião</b>.
+- 🚀 <b>Empreendedor</b> — construindo um escritório que trabalha com processos claros, dados organizados e atendimento próximo.
+- 🤖 <b>Entusiasta de tecnologia</b> — automação, inteligência artificial e sistemas próprios para tirar o trabalho repetitivo do caminho e deixar o advogado livre para pensar.
+
+> <i>⟢ Que a técnica esteja com você.</i>
 
 <br clear="right">
 
----
+## ⚙️ ARSENAL
 
-## 🛠️ Na cabine
-
-<p>
-  <img src="https://img.shields.io/badge/Claude-IA-D97757?style=flat-square" alt="Claude">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,git,github,vscode,windows&theme=dark" alt="Python, JavaScript, HTML, CSS, Git, GitHub, VS Code, Windows"><br><br>
+  <img src="https://img.shields.io/badge/Claude-AI%20copilot-D97757?style=for-the-badge&labelColor=000000&logo=anthropic&logoColor=D97757" alt="Claude">
 </p>
 
----
-
-## 🛩️ Frota
+## 🛩️ FROTA
 
 | Nave | Missão |
 |---|---|
-| **Sistema Cintra & Torres** *(privado)* | Sistema de gestão do escritório: captura automática das publicações do DJEN, pastas de processos, agenda de prazos, gerador de petições no papel timbrado e robôs especialistas por área do Direito. |
-| **Robô do DJEN** | Busca, três vezes por dia, as publicações dos advogados do escritório e as arquiva na pasta de cada processo. |
-| **Esquadrão de especialistas** | Agentes de IA para Direito Civil, Família, Execuções, Previdenciário, Trabalhista, Criminal e Marketing Jurídico, sempre com revisão do advogado. |
+| 🛸 <b>Sistema Cintra & Torres</b> (privado) | Gestão do escritório: captura automática das publicações do DJEN, pastas de processos, agenda de prazos, gerador de petições no papel timbrado e robôs especialistas. |
+| 🛸 <b>Robô do DJEN</b>  | Três vezes por dia, busca as publicações dos advogados do escritório e as arquiva na pasta de cada processo. |
+| 🛸 <b>Esquadrão de especialistas</b>  | Agentes de IA para Civil, Família, Execuções, Previdenciário, Trabalhista, Criminal e Marketing Jurídico — sempre com revisão do advogado. |
 
----
+## 📡 FREQUÊNCIAS ABERTAS
 
-## 📡 Frequências abertas
+Interessado em <b>direito, gestão de escritórios e tecnologia aplicada à advocacia</b>: automação de rotinas, organização de dados processuais e uso responsável de IA no dia a dia jurídico.
 
-Interessado em **direito, gestão de escritórios e tecnologia aplicada à advocacia**: automação de rotinas, organização de dados processuais e uso responsável de IA no dia a dia jurídico.
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:000000,50:FF5F1F,100:FFE81F&text=Que%20a%20t%C3%A9cnica%20esteja%20com%20voc%C3%AA.&fontSize=26&fontColor=000000&fontAlignY=72" alt="Que a técnica esteja com você." width="100%">
 
 <p align="center"><sub>⚖️ Conteúdo informativo, nos termos do Código de Ética e Disciplina da OAB e do Provimento 205/2021.</sub></p>

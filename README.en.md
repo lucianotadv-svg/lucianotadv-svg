@@ -1,70 +1,73 @@
+<p align="center"><a href="https://github.com/lucianotadv-svg">🇧🇷 Português</a> · <b>🇺🇸 English</b> · <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.es.md">🇪🇸 Español</a> · <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.zh.md">🇨🇳 中文</a></p>
+
 <p align="center">
-  <a href="https://github.com/lucianotadv-svg">🇧🇷 Português</a> ·
-  <b>🇺🇸 English</b> ·
-  <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.es.md">🇪🇸 Español</a> ·
-  <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.zh.md">🇨🇳 中文</a>
+  <img src="assets/crawl-en.svg" alt="Animated opening: Episode I, A new law practice" width="100%">
 </p>
 
 <p align="center">
   <img src="imagens/hangar.jpg" alt="Luciano Torres Almeida in a pilot suit, in front of a starship in the hangar" width="100%">
 </p>
 
-<h1 align="center">Luciano Torres Almeida</h1>
+<h1 align="center">⟪ LUCIANO TORRES ALMEIDA ⟫</h1>
 
 <p align="center">
-  <b>Lawyer · Entrepreneur · Technology enthusiast</b><br>
-  <i>A long time ago, in a law office not so far away, a lawyer decided that justice could fly faster too.</i>
+  <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.en.md"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3200&pause=900&color=FFE81F&center=true&vCenter=true&width=760&lines=Lawyer%20%E2%80%A2%20Entrepreneur%20%E2%80%A2%20Tech%20enthusiast;Debt%20enforcement%20%E2%80%A2%20Real%20estate%20%E2%80%A2%20Adverse%20possession;Law%20%2B%20Code%20%2B%20AI%20%3D%20Justice%20at%20warp%20speed" alt="Lawyer • Entrepreneur • Tech enthusiast · Debt enforcement • Real estate • Adverse possession · Law + Code + AI = Justice at warp speed"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OAB%2FSP-358.951-1F4E79?style=for-the-badge" alt="OAB/SP 358.951">
-  <img src="https://img.shields.io/badge/Base-S%C3%A3o%20Paulo%2C%20Brazil-D4A233?style=for-the-badge" alt="Base: São Paulo, Brazil">
-  <img src="https://img.shields.io/badge/Status-On%20a%20mission-C1440E?style=for-the-badge" alt="Status: on a mission">
+  <img src="https://img.shields.io/badge/OAB%2FSP-358.951-FFE81F?style=for-the-badge&labelColor=000000" alt="OAB/SP: 358.951">
+  <img src="https://img.shields.io/badge/Base-S%C3%A3o%20Paulo%2C%20Brazil-00E5FF?style=for-the-badge&labelColor=000000" alt="Base: São Paulo, Brazil">
+  <img src="https://img.shields.io/badge/Status-On%20a%20mission-FF5F1F?style=for-the-badge&labelColor=000000" alt="Status: On a mission">
+  <img src="https://komarev.com/ghpvc/?username=lucianotadv-svg&label=VISITORS&color=000000&style=for-the-badge" alt="visitors">
 </p>
 
----
+## `>_` ONBOARD TERMINAL
 
-## 🛰️ Mission report
+```console
+luciano@cintra-torres:~$ whoami
+Luciano Torres Almeida :: lawyer · entrepreneur · tech enthusiast
+luciano@cintra-torres:~$ cat ./base.txt
+Cintra & Torres Advogados Associados — São Paulo, Brazil
+luciano@cintra-torres:~$ ls ./practice
+debt-enforcement/  collections/  real-estate/  adverse-possession/
+luciano@cintra-torres:~$ sudo ./hyperdrive --bureaucracy=0
+[OK] deadlines under control · robots online · coffee ready
+luciano@cintra-torres:~$ █
+```
 
-<img src="imagens/piloto.jpg" alt="Portrait of Luciano in a pilot suit, holding the helmet" width="300" align="right">
+## 🛰️ MISSION REPORT
 
-**A pilot on three fronts:**
+<img src="imagens/piloto.jpg" alt="Portrait of Luciano in a pilot suit, holding the helmet" width="290" align="right">
 
-- ⚖️ **Lawyer** — partner at **Cintra & Torres Advogados Associados** (São Paulo, Brazil), working on **debt enforcement and collection** (for creditors and in the defense of debtors) and **real estate law**, with broad experience in **adverse possession (usucapião)**.
-- 🚀 **Entrepreneur** — building a law firm that runs on clear processes, organized data and close client care.
-- 🤖 **Technology enthusiast** — automation, artificial intelligence and in-house systems that take repetitive work out of the way and leave the lawyer free to think.
+<b>A pilot on three fronts:</b>
 
-> *May the tech be with you.*
+- ⚖️ <b>Lawyer</b> — partner at <b>Cintra & Torres Advogados Associados</b>, working on <b>debt enforcement and collection</b> (for creditors and in the defense of debtors) and <b>real estate law</b>, with broad experience in <b>adverse possession (usucapião)</b>.
+- 🚀 <b>Entrepreneur</b> — building a law firm that runs on clear processes, organized data and close client care.
+- 🤖 <b>Technology enthusiast</b> — automation, artificial intelligence and in-house systems that clear repetitive work out of the way and leave the lawyer free to think.
+
+> <i>⟢ May the tech be with you.</i>
 
 <br clear="right">
 
----
+## ⚙️ ARSENAL
 
-## 🛠️ In the cockpit
-
-<p>
-  <img src="https://img.shields.io/badge/Claude-AI-D97757?style=flat-square" alt="Claude">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,git,github,vscode,windows&theme=dark" alt="Python, JavaScript, HTML, CSS, Git, GitHub, VS Code, Windows"><br><br>
+  <img src="https://img.shields.io/badge/Claude-AI%20copilot-D97757?style=for-the-badge&labelColor=000000&logo=anthropic&logoColor=D97757" alt="Claude">
 </p>
 
----
-
-## 🛩️ Fleet
+## 🛩️ FLEET
 
 | Ship | Mission |
 |---|---|
-| **Cintra & Torres System** *(private)* | The firm's management system: automatic capture of court publications (DJEN), case folders, deadline calendar, petition generator on the firm's letterhead and specialist robots for each area of law. |
-| **DJEN Robot** | Three times a day, fetches the publications addressed to the firm's lawyers and files them in each case folder. |
-| **Specialist squadron** | AI agents for Civil, Family, Debt Enforcement, Social Security, Labor and Criminal Law, plus Legal Marketing, always reviewed by a lawyer. |
+| 🛸 <b>Cintra & Torres System</b> (private) | Firm management: automatic capture of court notices (DJEN), case folders, deadline calendar, petition generator on the firm's letterhead and specialist robots. |
+| 🛸 <b>DJEN Robot</b>  | Three times a day, fetches the notices addressed to the firm's lawyers and files them in each case folder. |
+| 🛸 <b>Specialist squadron</b>  | AI agents for Civil, Family, Debt Enforcement, Social Security, Labor, Criminal Law and Legal Marketing — always reviewed by a lawyer. |
 
----
+## 📡 OPEN FREQUENCIES
 
-## 📡 Open frequencies
+Interested in <b>law, law firm management and legal technology</b>: process automation, organized case data and responsible use of AI in everyday legal work.
 
-Interested in **law, law firm management and technology applied to legal practice**: process automation, organized case data and responsible use of AI in everyday legal work.
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:000000,50:FF5F1F,100:FFE81F&text=May%20the%20tech%20be%20with%20you.&fontSize=26&fontColor=000000&fontAlignY=72" alt="May the tech be with you." width="100%">
 
 <p align="center"><sub>⚖️ Informational content, in accordance with the Brazilian Bar (OAB) Code of Ethics and Provimento 205/2021.</sub></p>
