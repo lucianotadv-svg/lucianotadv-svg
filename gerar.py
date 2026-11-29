@@ -9,7 +9,9 @@ BASE = f"https://github.com/{U}/{U}/blob/main/"
 LINKS = {"pt": f"https://github.com/{U}", "en": BASE + "README.en.md", "es": BASE + "README.es.md", "zh": BASE + "README.zh.md"}
 NOMES = {"pt": "🇧🇷 Português", "en": "🇺🇸 English", "es": "🇪🇸 Español", "zh": "🇨🇳 中文"}
 ARQ = {"pt": "README.md", "en": "README.en.md", "es": "README.es.md", "zh": "README.zh.md"}
-AMARELO, LARANJA, CIANO = "FFE81F", "FF5F1F", "00E5FF"
+IG = "https://www.instagram.com/cintraetorresadvogados/"
+FB = "https://www.facebook.com/profile.php?id=61596727305295"
+AMARELO, LARANJA, CIANO ="FFE81F", "FF5F1F", "00E5FF"
 
 T = {
 "pt": dict(
@@ -230,6 +232,11 @@ luciano@cintra-torres:~$ █
 ## 📡 {t["h_freq"]}
 
 {t["freq"]}
+
+<p align="center">
+  <a href="{IG}"><img src="https://img.shields.io/badge/Instagram-@cintraetorresadvogados-E4405F?style=for-the-badge&labelColor=000000&logo=instagram&logoColor=E4405F" alt="Instagram @cintraetorresadvogados"></a>
+  <a href="{FB}"><img src="https://img.shields.io/badge/Facebook-Cintra%20%26%20Torres-1877F2?style=for-the-badge&labelColor=000000&logo=facebook&logoColor=1877F2" alt="Facebook Cintra & Torres"></a>
+</p>
 
 <img src="{footer}" alt="{html.escape(t['frase'])}" width="100%">
 

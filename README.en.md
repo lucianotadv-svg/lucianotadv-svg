@@ -68,6 +68,11 @@ luciano@cintra-torres:~$ █
 
 Interested in <b>law, law firm management and legal technology</b>: process automation, organized case data and responsible use of AI in everyday legal work.
 
+<p align="center">
+  <a href="https://www.instagram.com/cintraetorresadvogados/"><img src="https://img.shields.io/badge/Instagram-@cintraetorresadvogados-E4405F?style=for-the-badge&labelColor=000000&logo=instagram&logoColor=E4405F" alt="Instagram @cintraetorresadvogados"></a>
+  <a href="https://www.facebook.com/profile.php?id=61596727305295"><img src="https://img.shields.io/badge/Facebook-Cintra%20%26%20Torres-1877F2?style=for-the-badge&labelColor=000000&logo=facebook&logoColor=1877F2" alt="Facebook Cintra & Torres"></a>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:000000,50:FF5F1F,100:FFE81F&text=May%20the%20tech%20be%20with%20you.&fontSize=26&fontColor=000000&fontAlignY=72" alt="May the tech be with you." width="100%">
 
 <p align="center"><sub>⚖️ Informational content, in accordance with the Brazilian Bar (OAB) Code of Ethics and Provimento 205/2021.</sub></p>

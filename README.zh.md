@@ -68,6 +68,11 @@ luciano@cintra-torres:~$ █
 
 关注<b>法律、律所管理与法律科技</b>：流程自动化、案件数据整理，以及在日常法律工作中负责任地使用人工智能。
 
+<p align="center">
+  <a href="https://www.instagram.com/cintraetorresadvogados/"><img src="https://img.shields.io/badge/Instagram-@cintraetorresadvogados-E4405F?style=for-the-badge&labelColor=000000&logo=instagram&logoColor=E4405F" alt="Instagram @cintraetorresadvogados"></a>
+  <a href="https://www.facebook.com/profile.php?id=61596727305295"><img src="https://img.shields.io/badge/Facebook-Cintra%20%26%20Torres-1877F2?style=for-the-badge&labelColor=000000&logo=facebook&logoColor=1877F2" alt="Facebook Cintra & Torres"></a>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:000000,50:FF5F1F,100:FFE81F&text=%E6%84%BF%E6%8A%80%E6%9C%AF%E4%B8%8E%E4%BD%A0%E5%90%8C%E5%9C%A8%E3%80%82&fontSize=26&fontColor=000000&fontAlignY=72" alt="愿技术与你同在。" width="100%">
 
 <p align="center"><sub>⚖️ 本页内容仅供参考，符合巴西律师协会（OAB）职业道德守则及第 205/2021 号规定。</sub></p>

@@ -68,6 +68,11 @@ luciano@cintra-torres:~$ █
 
 Interessado em <b>direito, gestão de escritórios e tecnologia aplicada à advocacia</b>: automação de rotinas, organização de dados processuais e uso responsável de IA no dia a dia jurídico.
 
+<p align="center">
+  <a href="https://www.instagram.com/cintraetorresadvogados/"><img src="https://img.shields.io/badge/Instagram-@cintraetorresadvogados-E4405F?style=for-the-badge&labelColor=000000&logo=instagram&logoColor=E4405F" alt="Instagram @cintraetorresadvogados"></a>
+  <a href="https://www.facebook.com/profile.php?id=61596727305295"><img src="https://img.shields.io/badge/Facebook-Cintra%20%26%20Torres-1877F2?style=for-the-badge&labelColor=000000&logo=facebook&logoColor=1877F2" alt="Facebook Cintra & Torres"></a>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:000000,50:FF5F1F,100:FFE81F&text=Que%20a%20t%C3%A9cnica%20esteja%20com%20voc%C3%AA.&fontSize=26&fontColor=000000&fontAlignY=72" alt="Que a técnica esteja com você." width="100%">
 
 <p align="center"><sub>⚖️ Conteúdo informativo, nos termos do Código de Ética e Disciplina da OAB e do Provimento 205/2021.</sub></p>
