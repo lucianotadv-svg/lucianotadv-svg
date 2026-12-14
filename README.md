@@ -47,7 +47,7 @@
 
 ---
 
-## ⚔️ O duelo
+## O duelo
 
 <img src="assets/duelo.webp" width="100%" alt="Duelo de sabres de luz: Luciano contra Márcio Vader" />
 
@@ -119,7 +119,9 @@ Honestidade acima de tudo. Ajudar quem se gosta — e, se possível, não prejud
 
 <div align="center">
 
-### Que a Força esteja com você. ⚔️
+### Que a Força esteja com você.
+
+<img src="assets/luciano-gu-yoda-pixel.svg" width="100%" alt="Luciano e Gu Yoda pixelados, treinando com sabres de luz em movimento" />
 
 *E que os prazos nunca te peguem de surpresa.*
 
