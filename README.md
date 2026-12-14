@@ -68,7 +68,7 @@ Todo piloto rebelde tem seu Vader. O meu é um irmão de outra mãe, professor d
 ## Missões em andamento
 
 <div align="center">
-<img src="assets/duelo-pixel.svg" width="100%" alt="Duelo pixelado animado de sabres de luz entre Luciano e Márcio" />
+<img src="assets/duelo-foto.svg" width="100%" alt="Duelo animado de sabres de luz entre Luciano e Márcio, a partir das fotos reais" />
 </div>
 
 ### 🛰️ Sistema Cintra & Torres — o ERP da frota
@@ -95,8 +95,11 @@ Conteúdo informativo e ebook para traduzir o direito imobiliário para a língu
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Carteira da Ordem — OAB/SP 358.951](https://img.shields.io/badge/Carteira_da_Ordem-OAB%2FSP_358.951-1F4E79?style=for-the-badge)
+![Microsoft AI-900](https://img.shields.io/badge/Microsoft-AI--900-00A4EF?style=for-the-badge)
+![Simpatia](https://img.shields.io/badge/Simpatia-sempre_a_bordo-C9A227?style=for-the-badge)
 
-**Certificações SENAI:** Programação em Python · Designer de Interface Web
+**Certificações:** Microsoft AI-900 · SENAI Programação em Python · SENAI Designer de Interface Web
 
 ---
 
@@ -121,7 +124,7 @@ Honestidade acima de tudo. Ajudar quem se gosta — e, se possível, não prejud
 
 ### Que a Força esteja com você.
 
-<img src="assets/luciano-gu-yoda-pixel.svg" width="100%" alt="Luciano e Gu Yoda pixelados, treinando com sabres de luz em movimento" />
+<img src="assets/luciano-gu-foto.svg" width="100%" alt="Luciano e Gu Yoda em movimento, a partir das fotos reais, sabres de luz acesos" />
 
 *E que os prazos nunca te peguem de surpresa.*
 
