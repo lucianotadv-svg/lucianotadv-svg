@@ -12,7 +12,7 @@
 
 </div>
 
-<img src="assets/hero-falcon.webp" width="100%" alt="A tripulação da Millennium Falcon" />
+<img src="assets/hero-falcon.webp" width="100%" alt="Luciano e a tripulação da nave" />
 
 <div align="center">
 
@@ -28,30 +28,25 @@
 
 ---
 
-## 🚀 A tripulação
+## 🚀 O protagonista
 
-| Tripulante | Função na Falcon | Missão |
+| Protagonista | Função na nave | Missão |
 |---|---|---|
 | **Luciano** | Piloto rebelde | Comanda a nave: advocacia, tecnologia e a família. Sabre de luz na cintura |
-| **Ivanete (Nete)** | Princesa Leia | A força que mantém todos unidos — honestidade, amor e teimosia boa |
-| **Gustavo (Gu)** | Yoda | Sabedoria de 7 anos, energia infinita, paçoquento quando serelepe |
-| **Deyves (mano)** | Han Solo | Lealdade de irmão, sempre a postos — nunca diga as probabilidades para ele |
-| **Sidney** | Jedi | Filosofia, estratégia e a outra metade do escritório |
-| **Márcio** | Darth Vader (sem capacete) | Inteligência afiada e sarcasmo do lado sombrio — mas é dos nossos |
 
 <div align="center">
-<img src="assets/gu-yoda.webp" width="340" alt="Gu, o Mestre Jedi mirim" />
+<img src="assets/gu-yoda.webp" width="340" alt="Pequeno mestre a bordo da nave" />
 
-*"Fazer ou não fazer. Tentativa não há."* — Gu, provavelmente, entre uma paçoca e outra.
+*"Fazer ou não fazer. Tentativa não há."*
 </div>
 
 ---
 
 ## O duelo
 
-<img src="assets/duelo.webp" width="100%" alt="Duelo de sabres de luz: Luciano contra Márcio Vader" />
+<img src="assets/duelo.webp" width="100%" alt="Luciano em duelo de sabres de luz" />
 
-Todo piloto rebelde tem seu Vader. O meu é um irmão de outra mãe, professor de segurança de dados, são-paulino convicto — e o duelo entre nós é só de ideias (e de futebol). O sabre azul defende a tese; o vermelho tenta derrubar. No fim, quem vence é a amizade.
+Todo piloto rebelde encontra um adversário à altura. Aqui, o duelo é só de ideias (e de futebol). O sabre azul defende a tese; o vermelho tenta derrubar. No fim, quem vence é a amizade.
 
 ---
 
@@ -68,14 +63,14 @@ Todo piloto rebelde tem seu Vader. O meu é um irmão de outra mãe, professor d
 ## Missões em andamento
 
 <div align="center">
-<img src="assets/duelo-foto.svg" width="100%" alt="Duelo animado de sabres de luz entre Luciano e Márcio, a partir das fotos reais" />
+<img src="assets/duelo-foto.svg" width="100%" alt="Duelo animado de sabres de luz de Luciano, a partir das fotos reais" />
 </div>
 
 ### 🛰️ Sistema Cintra & Torres — o ERP da frota
 Sistema de gestão jurídica construído do zero: captura de publicações do DJEN, triagem de prazos em 3 grupos, agenda, processos, financeiro, guias de custas com travas anti-erro, gerador de petições no papel timbrado e uma equipe de agentes especialistas (Civil, Família, Execuções, Previdenciário, Trabalhista, Criminal, Imobiliário, Marketing). Em migração para núcleo próprio — servidor, banco e gateway de IA com tetos de gasto — para voar sem depender de plataforma nenhuma.
 
 ### 🎮 O Jogo da Vida
-Jogo familiar de palavras para a Nete fortalecer leitura e escrita brincando com o Gu: Jovem Guarda, novelas dos anos 80, rádio de época, TV de tubo e as histórias da família virando arquivo de voz. Porque a maior missão da frota é cuidar de quem cuidou de nós.
+Jogo familiar de palavras para fortalecer leitura e escrita brincando em família: Jovem Guarda, novelas dos anos 80, rádio de época, TV de tubo e as histórias da família virando arquivo de voz. Porque a maior missão da frota é cuidar de quem cuidou de nós.
 
 ### 📊 Jurimetria preditiva
 Modelos de machine learning sobre dados do CNJ/DataJud para estimar desfechos, acordos e prazos com honestidade metodológica: AUC medido contra linha de base, resultados negativos declarados, nenhum número inventado.
@@ -124,7 +119,7 @@ Honestidade acima de tudo. Ajudar quem se gosta — e, se possível, não prejud
 
 ### Que a Força esteja com você.
 
-<img src="assets/gu-yoda-dando-bronca.svg" width="100%" alt="Gu Yoda dando bronca em Luciano dentro da nave: E o prazo?!" />
+<img src="assets/gu-yoda-dando-bronca.svg" width="100%" alt="Luciano levando bronca dentro da nave: E o prazo?!" />
 
 *E que os prazos nunca te peguem de surpresa.*
 
