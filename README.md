@@ -124,7 +124,7 @@ Honestidade acima de tudo. Ajudar quem se gosta — e, se possível, não prejud
 
 ### Que a Força esteja com você.
 
-<img src="assets/luciano-gu-foto.svg" width="100%" alt="Luciano e Gu Yoda em movimento, a partir das fotos reais, sabres de luz acesos" />
+<img src="assets/gu-yoda-dando-bronca.svg" width="100%" alt="Gu Yoda dando bronca em Luciano dentro da nave: E o prazo?!" />
 
 *E que os prazos nunca te peguem de surpresa.*
 
