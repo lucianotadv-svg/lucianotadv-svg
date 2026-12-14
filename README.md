@@ -55,17 +55,21 @@ Todo piloto rebelde tem seu Vader. O meu é um irmão de outra mãe, professor d
 
 ---
 
-## 🛸 A nave: interior da Millennium Falcon
+## 🛸 AQUI A MÁGICA ACONTECE
 
-<img src="assets/falcon-interior.webp" width="100%" alt="Interior da Millennium Falcon" />
+<img src="assets/escritorio-nave-jurimetria.svg" width="100%" alt="Luciano no escritório jurídico dentro da nave, com dashboard holográfico de jurimetria animado" />
 
 É aqui que as missões são planejadas: execuções, usucapião, jurimetria preditiva e sistemas que rodam sem depender de ninguém estar com o aplicativo aberto. A Falcon pode parecer sucata por fora — por dentro, é a nave mais rápida da galáxia.
 
-<img src="assets/naves.webp" width="100%" alt="A frota" />
+<img src="assets/frota-animada.svg" width="100%" alt="Frota em movimento, com parallax e tiros laser" />
 
 ---
 
-## ⚔️ Missões em andamento
+## Missões em andamento
+
+<div align="center">
+<img src="assets/duelo-pixel.svg" width="100%" alt="Duelo pixelado animado de sabres de luz entre Luciano e Márcio" />
+</div>
 
 ### 🛰️ Sistema Cintra & Torres — o ERP da frota
 Sistema de gestão jurídica construído do zero: captura de publicações do DJEN, triagem de prazos em 3 grupos, agenda, processos, financeiro, guias de custas com travas anti-erro, gerador de petições no papel timbrado e uma equipe de agentes especialistas (Civil, Família, Execuções, Previdenciário, Trabalhista, Criminal, Imobiliário, Marketing). Em migração para núcleo próprio — servidor, banco e gateway de IA com tetos de gasto — para voar sem depender de plataforma nenhuma.
