@@ -59,7 +59,7 @@ Todo piloto rebelde tem seu Vader. O meu é um irmão de outra mãe, professor d
 
 <img src="assets/escritorio-nave-jurimetria.svg" width="100%" alt="Luciano no escritório jurídico dentro da nave, com dashboard holográfico de jurimetria animado" />
 
-É aqui que as missões são planejadas: execuções, usucapião, jurimetria preditiva e sistemas que rodam sem depender de ninguém estar com o aplicativo aberto. A Falcon pode parecer sucata por fora — por dentro, é a nave mais rápida da galáxia.
+É aqui que as missões são planejadas: execuções, usucapião, jurimetria preditiva e sistemas que rodam sem depender de ninguém estar com o aplicativo aberto. Advocacia, dados, sistemas e família: missões diferentes, todas em movimento.
 
 <img src="assets/frota-animada.svg" width="100%" alt="Frota em movimento, com parallax e tiros laser" />
 
