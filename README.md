@@ -1,3 +1,9 @@
+<p align="center"><b>🇧🇷 Português</b> · <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.en.md">🇺🇸 English</a> · <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.es.md">🇪🇸 Español</a> · <a href="https://github.com/lucianotadv-svg/lucianotadv-svg/blob/main/README.zh.md">🇨🇳 中文</a></p>
+
+<p align="center">
+  <img src="assets/crawl-pt.svg" alt="Abertura animada: Episódio I, Uma nova advocacia" width="100%">
+</p>
+
 <div align="center">
 
 # 🌌 Há muito tempo, numa galáxia muito, muito distante...
